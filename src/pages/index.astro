@@ -1,0 +1,37 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>你好，我是ZIV PUA 👋</h1>
+			<p>
+				一名热爱底层系统与全栈开发的准 Computer Science 学生。这里记录了我的项目、踩坑与技术笔记。
+			</p>
+
+			<h2>核心项目</h2>
+			<ul>
+				<li>
+					<strong>自制手机 OS Kernel（进度 20%）</strong> — 从零构建手机操作系统内核，探索内存管理、调度与底层硬件交互。
+				</li>
+				<li>
+					<strong>订球场网站（已完成）</strong> — 真实可用的全栈球场预订系统，包含时间段防冲突与业务状态管理。
+				</li>
+			</ul>
+
+			<p>
+				欢迎点击顶部导航的 <strong>Blog</strong> 查看我的开发记录！
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>
