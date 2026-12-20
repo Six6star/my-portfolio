@@ -1,16 +1,185 @@
 ---
-title: 'First post'
-description: 'Lorem ipsum dolor sit amet'
-pubDate: 'Jul 08 2022'
+title: '《从零开始制作自己的 Kernel：XIN OS 的第一步》'
+description: '-'
+pubDate: 'Dec 01 2026'
 heroImage: '../../assets/blog-placeholder-3.jpg'
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
+从零开始制作自己的 Kernel：XIN OS 的第一步
 
-Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc. Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra massa massa ultricies mi.
 
-Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
 
-Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id cursus metus aliquam eleifend mi.
+一个关于操作系统的想法
+--------------------
 
-Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
+一直以来，我对操作系统（Operating System, OS）都很好奇。
+
+我们每天使用手机、电脑，打开应用程序、浏览网页、播放音乐，但很少真正思考一个问题：
+
+究竟是什么让一台机器能够运行这些东西？
+
+手机为什么能够开机？应用程序是如何运行的？处理器又是如何知道下一步应该执行什么指令？
+
+这些问题逐渐让我对操作系统产生了兴趣。
+
+后来，我产生了一个想法：
+
+如果我不只是使用别人制作的操作系统，而是亲自从零开始制作一个属于自己的 OS，会怎么样？
+
+于是，XIN OS 项目开始了。
+
+
+
+从 StandOS 到 XIN OS
+-------------------
+
+最初，这个项目使用的名字是 StandOS。后来，我决定将它改名为 XIN OS。
+
+XIN 这个名字对我来说有三层含义：
+
+新（Innovation）：代表创新与新的可能性。
+
+芯（Core）：代表操作系统最核心的部分。
+
+心（User-centered）：代表以用户体验为中心的设计理念。
+
+我希望未来的 XIN OS 不只是一个能够运行的操作系统。
+
+它应该拥有流畅的体验、简约的界面、精致的动画，以及一种东方水墨般安静、优雅的设计风格。
+
+不过，在实现这些想法之前，我必须先解决一个更基础的问题：
+
+如何让一台机器运行我自己写的操作系统？
+
+
+
+从 Kernel 开始
+--------------
+
+在正式开发之前，我开始接触操作系统的基础知识。
+
+我逐渐了解到，Kernel（内核）是操作系统最重要的组成部分之一。
+
+它负责管理计算机硬件资源，并为其他系统组件提供基础服务。
+
+例如：
+
+Memory Management（内存管理）
+
+Process Management（进程管理）
+
+Device Drivers（设备驱动程序）
+
+Hardware Communication（硬件通信）
+
+Interrupt Handling（中断处理）
+
+这让我意识到，制作操作系统并不是简单地设计一个漂亮的桌面界面。
+
+真正困难的部分，是理解计算机硬件如何运作，以及如何让自己的代码直接与硬件沟通。
+
+因此，我决定从 Kernel 开始。
+
+
+
+我的第一个 Kernel
+----------------
+
+我的开发环境主要使用 Windows、Visual Studio Code、Arm GNU Toolchain 和 QEMU。
+
+由于 XIN OS 的目标是 ARM64 手机平台，我选择 ARM64 作为主要架构。
+
+一开始，我需要理解几个重要的组成部分：
+
+1. Boot Assembly
+这是系统启动过程中的基础代码，负责进行最初的处理器初始化，并将执行流程交给 Kernel。
+
+2. Kernel
+这是整个系统的核心，负责后续的初始化与资源管理。
+
+3. UART
+UART 是一种串行通信接口。
+在开发初期，我使用 UART 将 Kernel 的信息输出到终端，以便观察系统是否成功运行。
+
+4. Linker Script
+Linker Script 负责告诉链接器如何安排 Kernel 的不同部分在内存中的位置。
+
+这些内容对初学者来说并不简单。很多时候，我需要先理解一段指令的作用，才敢继续下一步。
+
+
+
+第一次成功启动
+-------------
+
+这是目前开发过程中最让我印象深刻的时刻。
+
+经过一系列的编写、编译、链接和测试，我终于成功在 QEMU 中启动了自己的 Kernel。
+
+终端出现了以下信息：
+
+“
+Free memory starts at: 0x0000000040087000
+
+XIN OS Kernel started!
+
+ARM64 initialization complete.
+                                           ”
+
+这几行文字看起来可能很普通。
+
+但对我来说，它们代表着一件非常重要的事情：
+
+我写的代码已经不再只是一个普通的 C 程序。
+
+它已经能够作为一个独立的 Kernel，在模拟的 ARM64 机器上启动并执行。
+
+那一刻，我第一次真正感受到，自己正在制作一个操作系统。
+
+但这只是开始。
+
+虽然 Kernel 已经成功启动，但距离真正的操作系统还有非常遥远的距离。
+
+目前的 XIN OS 还没有完整的：
+
+Memory Management System
+Interrupt Controller
+Scheduler
+Process Management
+Device Drivers
+Filesystem
+Graphical User Interface
+...
+
+更不用说让它真正运行在一台 ARM64 手机上了。
+
+我也逐渐明白，能够启动 Kernel，并不代表已经完成了操作系统。
+
+这只是整个工程的起点。
+
+接下来，我需要进一步理解处理器、内存、硬件设备、虚拟机，以及操作系统内部各个部分之间的关系。
+
+
+
+我的目标
+--------
+
+我最终希望 XIN OS 能够成为一个真正属于自己的 ARM64 手机操作系统。
+
+我知道这不会是一件容易的事。
+
+从一个没有操作系统开发经验的初学者，到能够独立设计和开发 Kernel，再到最终实现完整的手机操作系统，中间还有非常多的知识需要学习。
+
+但我并不打算急着跳过这些基础。
+
+我希望自己能够真正理解每一个部分，而不是单纯复制代码，让它成功运行就算了。
+
+这不是一个单纯想制作操作系统的项目，而是一个从零开始理解计算机、理解硬件，并亲手创造操作系统的过程。
+
+XIN OS 目前还很小。
+
+但它已经启动了。
+
+而这只是开始。
+
+
+XIN OS — Built from the ground up.
